@@ -1,0 +1,1 @@
+Go to settings > Erase my account
